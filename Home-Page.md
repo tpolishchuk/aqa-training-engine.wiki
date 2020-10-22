@@ -1,0 +1,1 @@
+![](https://github.com/tpolishchuk/aqa-training-engine/blob/master/documentation/home_page.png)
